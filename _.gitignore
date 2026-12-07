@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+# Do NOT commit real NIA records; keep them local
+data/real_*.csv
